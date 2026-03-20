@@ -1,0 +1,19 @@
+.env
+.env.local
+.env.*.local
+
+# Supabase local
+.supabase/
+supabase/.temp/
+
+# Deno cache
+.deno/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
